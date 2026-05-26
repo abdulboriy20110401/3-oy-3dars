@@ -1,0 +1,227 @@
+*{
+padding: 0;
+margin: 0;
+box-sizing: border-box;
+list-style: none;
+text-decoration: none;
+color: inherit;
+}
+nav{
+    background-color: black;
+    padding: 55px 0 36px;
+    color: white;
+}
+.soat{
+    display: flex;
+    align-items: center;
+    gap: 110px;
+    font-weight: 800;
+    font-size: 27px;
+  margin: 0 auto;
+  text-shadow: 0 4px 7.4px white;
+}
+.container{
+    max-width: 90%;
+    margin: 0 auto;
+}
+.div-1{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+   
+}
+header{
+    background-image: url(./images/Rectangle\ 2\ \(2\).png);
+    
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+.salom{
+    font-weight: 700;
+    font-size: 64px;
+ background-color: white;
+    width: 602px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 30px;
+    box-shadow: 16px 18px 28px white;
+    margin: 37px auto;
+}
+.ota{
+    display: flex;
+align-items: center;
+justify-content: space-between;
+}
+.card1{
+    width: 240px;
+    height: 212px;
+    background-color: #32FB00;
+margin: 185px 0 88px;
+  color: red;
+    font-weight: 700;
+    font-size: 24px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    box-shadow: 0 22px 27.8px #FFF9F940;
+    text-shadow: 0 4px 7.4px white;
+}
+.card2{
+    width: 240px;
+    height: 212px;
+    background-color: #F70101;
+    position: absolute;
+    top: 13%;
+    left: 40%;
+     color: white;
+    font-weight: 700;
+    font-size: 24px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-shadow: 0 4px 7.4px white;
+}
+.cards{
+    position: relative;
+}
+
+.card3{
+    width: 240px;
+    height: 212px;
+    background-color: #32FB00;
+margin: 185px 0 88px;
+ color: red;
+    font-weight: 700;
+    font-size: 24px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-shadow: 0 4px 7.4px white;
+    box-shadow: 0 22px 27.8px #FFF9F940;
+}
+
+.card4{
+    width: 411px;
+    height: 212px;
+    background-color: #F70101;
+    position: absolute;
+    top: 13%;
+    left: -35%;
+    border-radius: 100px;
+     color: white;
+    font-weight: 700;
+    font-size: 24px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-shadow: 0 4px 7.4px white;
+}
+
+.card5{
+    width: 240px;
+    height: 212px;
+    background-color: #32FB00;
+margin: 185px 0 88px;
+ color: red;
+    font-weight: 700;
+    font-size: 24px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    box-shadow: 0 22px 27.8px #FFF9F940;
+    text-shadow: 0 4px 7.4px white;
+}
+
+.card6{
+    width: 240px;
+    height: 212px;
+    background-color: #F70101;
+    position: absolute;
+    top: 13%;
+    left: -50%;
+    color: white;
+    font-weight: 700;
+    font-size: 24px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-shadow: 0 4px 7.4px white;
+}
+main{
+    background-color: black;
+    padding: 80px 0;
+}
+.salom-2{
+    font-weight: 700;
+    font-size: 64px;
+ background-color: white;
+    width: 602px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 30px;
+    box-shadow: 16px 18px 28px white;
+    margin: 0 auto;
+}
+.ota-3{
+    display: flex;
+    align-items: center;
+    
+    margin: 125px 0 150px;
+   justify-content: space-between;
+}
+.bola-1{
+    width: 370px;
+    background-color: #7B2525;
+    color: white;
+}
+.hello{
+    text-shadow: 0 4px 7.4px white;
+    font-weight: 700;
+    font-size: 36px;
+    text-align: center;
+    margin-top: 50px;
+}
+.parag-1{
+    width: 280px;
+    font-weight: 700;
+    font-size: 20px;
+    text-align: center;
+    margin: 68px auto 89px;
+}
+.img-1{
+    margin: 70px auto 50px;
+    display: flex;
+    justify-content: center;
+}
+.img-2{
+    margin: 22px auto 20px;
+    display: flex;
+    justify-content: center;
+}
+.hello-2{
+    text-shadow: 0 4px 7.4px white;
+    font-weight: 700;
+    font-size: 36px;
+    text-align: center;
+    margin-top: 40px;
+}
+.container-main{
+    max-width: 90%;
+    margin: 130px auto;
+}
+.div-2{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+.title{
+    display: flex;
+    align-items: center;
+    gap: 110px;
+    font-weight: 800;
+    font-size: 27px;
+ 
+  text-shadow: 0 4px 7.4px white;
+}
